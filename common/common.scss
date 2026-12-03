@@ -355,3 +355,25 @@ html.dark-scheme {
     color: rgba(116, 185, 176, 0.9) !important; // Muted teal
   }
 }
+
+// ============================================
+// Site footer: plain links to Goblin News (common/footer.html)
+// ============================================
+
+.pg-site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25em 0.75em;
+  padding: 1.25em 1em 2em;
+  font-size: var(--font-down-1);
+  color: var(--primary-medium);
+
+  a {
+    color: var(--primary-medium);
+
+    &:hover {
+      color: var(--pg-pistachio);
+    }
+  }
+}
